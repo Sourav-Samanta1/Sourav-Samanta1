@@ -24,7 +24,7 @@
   <li>Generative AI</li>
 </ul>
 
-- 📫 How to reach me **souravsamanta.aiml@gmail.com**
+- 📫 How to reach me **souravsamanta.ai@gmail.com**
 
 - ⚡ Fun fact **I think i am funny**
   
