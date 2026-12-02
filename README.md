@@ -7,7 +7,7 @@
 
 
 <h1 align="center">Hi 👋, I'm Sourav Samanta</h1>
-<h3 align="center">I'm a Data Scientist at AIML LABS PVT.LTD</h3>
+<h3 align="center">I'm a Data Scientist at Mindsprint</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sourav-samanta1&label=Profile%20views&color=0e75b6&style=flat" alt="sourav-samanta1" /> </p>
 
